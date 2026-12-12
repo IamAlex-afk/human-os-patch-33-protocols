@@ -110,9 +110,10 @@
       nextBtn.hidden = last;
       nextBtn.disabled = !answered(i);
       submitBtn.hidden = !last;
+      if (!focus) return;                          // first render on page load: never move the page
       var top = bar.getBoundingClientRect().top;
       if (top < 0 || top > window.innerHeight * 0.5) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      if (focus) qs[i].querySelector('legend').focus({ preventScroll: true });
+      qs[i].querySelector('legend').focus({ preventScroll: true });
     };
     qs.forEach(function (q) { q.querySelector('legend').setAttribute('tabindex', '-1'); });
     form.addEventListener('pointerdown', function () { pointer = true; });
