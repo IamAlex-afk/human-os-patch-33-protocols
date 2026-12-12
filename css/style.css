@@ -1701,3 +1701,6 @@ footer nav.lang-links a { color: var(--accent); }
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
 }
 @media print { .lang-suggest-banner { display: none; } }
+/* while the strip is shown, keep focused/scrolled-to elements and the page end above it (WCAG 2.4.11) */
+html:has(.lang-suggest-banner:not([hidden])) { scroll-padding-bottom: 5.5rem; }
+body:has(.lang-suggest-banner:not([hidden])) { padding-bottom: 5.5rem; }
