@@ -529,6 +529,46 @@
      "text": "आप AI में अपनापन और सहारा ढूँढते हैं। धीरे-धीरे लोगों से संपर्क फिर से बढ़ाएँ; अगर ज़्यादातर समय अकेलापन या उदासी रहती है, तो किसी भरोसेमंद व्यक्ति या विशेषज्ञ से बात करें।"
     }
    ]
+  },
+  "id": {
+   "options": [
+    "Tidak pernah",
+    "Jarang",
+    "Kadang-kadang",
+    "Sering",
+    "Terus-menerus"
+   ],
+   "items": [
+    "Apakah kamu beralih ke AI saat merasa kesepian?",
+    "Apakah kamu menceritakan hal yang membuatmu khawatir kepada AI sebelum kepada orang lain?",
+    "Apakah kamu mengobrol dengan AI untuk menenangkan diri saat sedang kesal?",
+    "Apakah kamu memilih mengobrol dengan AI daripada bertemu atau menelepon orang?",
+    "Apakah kamu menghabiskan lebih sedikit waktu dengan teman atau keluarga karena mengobrol dengan AI?",
+    "Apakah kamu merasa AI lebih memahamimu daripada orang-orang di sekitarmu?",
+    "Apakah kamu menganggap chatbot AI sebagai teman atau pendamping?",
+    "Apakah kamu rindu mengobrol dengan AI saat sehari tidak memakainya?",
+    "Apakah kamu peduli dengan apa yang “dipikirkan” chatbot AI tentang dirimu?",
+    "Apakah kamu lebih menantikan mengobrol dengan AI daripada dengan orang?"
+   ],
+   "areas": {
+    "comfort": "AI sebagai penghibur",
+    "people": "AI sebagai ganti manusia",
+    "bond": "Ikatan dengan chatbot"
+   },
+   "levels": [
+    {
+     "name": "Keterikatan rendah",
+     "text": "Bagimu AI adalah alat, bukan sumber kedekatan. Tetap lakukan percakapan pentingmu dengan manusia."
+    },
+    {
+     "name": "Keterikatan sedang",
+     "text": "AI sudah berperan dalam perasaanmu. Langkah kecil bisa membantu: saat ingin berbagi sesuatu, ceritakan dulu kepada satu orang, lalu kepada AI jika masih ingin."
+    },
+    {
+     "name": "Keterikatan kuat",
+     "text": "Kamu bersandar pada AI untuk kedekatan dan kenyamanan. Cobalah membangun kembali hubungan dengan orang lain sedikit demi sedikit; jika kamu sering merasa kesepian atau murung, bicaralah dengan orang yang kamu percaya atau dengan tenaga profesional."
+    }
+   ]
   }
  }
 }

@@ -1433,7 +1433,7 @@ nav.info-box .book-link:hover, nav.info-box .book-link:focus-visible { backgroun
 nav.info-box #navAssessment { flex-direction: column; width: 100%; max-width: 26rem; padding: 1rem 1.5rem;
   font-size: 1.2rem; background: var(--accent); color: var(--bg); border: none; box-shadow: 0 0 25px var(--accent-soft); }
 nav.info-box #navAssessment:hover, nav.info-box #navAssessment:focus-visible { background: #00ff88; color: var(--bg); transform: translateY(-2px); }
-nav.info-box #navAssessment .cta-sub { font-size: 0.82rem; font-weight: 600; opacity: 0.85; margin-top: 0.2rem; }
+nav.info-box #navAssessment .cta-sub, nav.info-box #navAssessment > span { font-size: 0.82rem; font-weight: 600; opacity: 0.85; margin-top: 0.2rem; }
 /* source links inside the "what this measures" block: readable on the dark background */
 #infoSources a{color:var(--accent);text-decoration:underline;word-break:break-word;}
 
@@ -1455,7 +1455,7 @@ nav.info-box #navAssessment .cta-sub { font-size: 0.82rem; font-weight: 600; opa
 .site-link[aria-current="page"] { background: var(--accent-soft); color: var(--text); border-color: var(--accent); }
 .site-link-cta { background: var(--accent); color: var(--bg); border-color: var(--accent); }
 .site-link-cta:hover, .site-link-cta:focus-visible { background: #00ff88; color: var(--bg); }
-.site-link .cta-sub { display: none; }
+.site-link .cta-sub, .site-link > span { display: none; }   /* prerendered HTML has the facts line as a plain span: hide it before JS too (CLS) */
 @media (max-width: 600px) {
   /* every menu link visible (wraps instead of scrolling out of sight); the language button sits in the header
      and scrolls with the page instead of floating over the questions */
@@ -1681,3 +1681,23 @@ details.info-more[open] { padding-bottom: 1rem; }
 .myres-forget:hover, .myres-forget:focus-visible { color: var(--text); border-color: var(--text-dim); }
 .myres-msg { color: var(--accent); font-size: 0.9rem; }
 footer nav.lang-links a { color: var(--accent); }
+
+/* Stepper before js/scale.js runs: the same layout from the first paint, so nothing jumps (CLS).
+   Bar 26px + 1rem margin above the first statement, Back/Next 48px + 1rem below; without JS the full list stays. */
+@media screen and (scripting: enabled) {
+  #scaleForm:not(.scale-stepper) fieldset.scale-q ~ fieldset.scale-q,
+  #scaleForm:not(.scale-stepper) .scale-submit { display: none; }
+  #scaleForm:not(.scale-stepper) fieldset.scale-q { min-height: 22rem; }
+  #scaleForm:not(.scale-stepper)::before { content: ''; display: block; height: calc(26px + 1rem); }
+  #scaleForm:not(.scale-stepper)::after { content: ''; display: block; height: calc(48px + 1rem); }
+}
+
+/* Language suggestion: a strip pinned to the bottom of the screen, over the page.
+   It appears after load, so inside the page it pushed everything down (CLS 0.11 on phones). */
+.lang-suggest-banner {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  width: min(40rem, calc(100% - 1.5rem)); margin: 0; z-index: 900;
+  background: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--surface);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+@media print { .lang-suggest-banner { display: none; } }

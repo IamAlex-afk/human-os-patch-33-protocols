@@ -10,6 +10,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/
 https://iamalex-afk.github.io/human-os-patch-33-protocols/faq.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/faq.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/faq.html
@@ -22,6 +23,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/faq.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/faq.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/faq.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/faq.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/faq.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/protocols.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/protocols.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/protocols.html
@@ -34,6 +36,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/protocols.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/protocols.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/protocols.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/protocols.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/protocols.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/about.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/about.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/about.html
@@ -46,6 +49,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/about.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/about.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/about.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/about.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/about.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/methodology.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/methodology.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/methodology.html
@@ -58,6 +62,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/methodology.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/methodology.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/methodology.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/methodology.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/methodology.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/fear-of-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/fear-of-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/fear-of-ai.html
@@ -70,6 +75,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/fear-of-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/fear-of-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/fear-of-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/fear-of-ai.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/fear-of-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/emotional-attachment-to-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/emotional-attachment-to-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/emotional-attachment-to-ai.html
@@ -82,6 +88,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/emotional-attachmen
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/emotional-attachment-to-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/emotional-attachment-to-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/emotional-attachment-to-ai.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/emotional-attachment-to-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ai-and-thinking.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/ai-and-thinking.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/ai-and-thinking.html
@@ -94,6 +101,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/ai-and-thinking.htm
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/ai-and-thinking.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/ai-and-thinking.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/ai-and-thinking.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/ai-and-thinking.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ai-and-productivity.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/ai-and-productivity.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/ai-and-productivity.html
@@ -106,6 +114,7 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/ai-and-productivity
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/ai-and-productivity.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/ai-and-productivity.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/ai-and-productivity.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/ai-and-productivity.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/what-science-knows-about-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/what-science-knows-about-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/es/what-science-knows-about-ai.html
@@ -118,3 +127,4 @@ https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/what-science-knows-
 https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/what-science-knows-about-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/it/what-science-knows-about-ai.html
 https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/what-science-knows-about-ai.html
+https://iamalex-afk.github.io/human-os-patch-33-protocols/id/what-science-knows-about-ai.html

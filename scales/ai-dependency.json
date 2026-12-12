@@ -529,6 +529,46 @@
      "text": "आपके जवाब AI पर ज़्यादा निर्भरता दिखाते हैं। बिना AI का कुछ समय तय करें और देखें कि क्या बदलता है; अगर इससे पढ़ाई, काम या रिश्तों पर असर पड़ रहा है, तो मदद लें।"
     }
    ]
+  },
+  "id": {
+   "options": [
+    "Tidak pernah",
+    "Jarang",
+    "Kadang-kadang",
+    "Sering",
+    "Terus-menerus"
+   ],
+   "items": [
+    "Apakah kamu memikirkan AI bahkan saat sedang tidak memakainya?",
+    "Apakah kamu membuka AI karena kebiasaan, sebelum tahu apakah kamu membutuhkannya?",
+    "Apakah kamu menghabiskan lebih banyak waktu dengan AI daripada yang kamu rencanakan?",
+    "Apakah kamu pernah mencoba mengurangi pemakaian AI tetapi tidak berhasil?",
+    "Apakah kamu menunda tugasmu sendiri karena sibuk dengan AI?",
+    "Apakah pemakaian AI pernah menimbulkan masalah di sekolah, di tempat kerja, atau dengan orang-orang terdekatmu?",
+    "Apakah kamu merasa tidak bisa lagi melakukan hal-hal yang dulu bisa kamu lakukan tanpa AI?",
+    "Apakah kamu merasa mudah tersinggung atau gelisah saat tidak bisa memakai AI?",
+    "Apakah kamu merasa bingung saat AI tidak tersedia untuk sementara?",
+    "Apakah kamu beralih ke AI agar merasa lebih baik saat stres atau sedih?"
+   ],
+   "areas": {
+    "craving": "Dorongan memakai AI",
+    "control": "Kendali dan dampak",
+    "withdrawal": "Tanpa AI dan suasana hati"
+   },
+   "levels": [
+    {
+     "name": "Ketergantungan rendah",
+     "text": "Bagimu AI adalah alat, dan kamu tetap memegang kendali. Terus perhatikan kapan kamu meraihnya karena kebiasaan."
+    },
+    {
+     "name": "Ketergantungan sedang",
+     "text": "AI sudah mengambil tempat yang cukup terasa dalam harimu. Langkah kecil bisa membantu: kerjakan dulu satu tugas sehari sendiri, lalu periksa dengan AI."
+    },
+    {
+     "name": "Ketergantungan tinggi",
+     "text": "Jawabanmu menunjukkan ketergantungan yang kuat pada AI. Coba tetapkan waktu-waktu tanpa AI dan perhatikan apa yang berubah; jika ini mengganggu sekolah, pekerjaan, atau hubunganmu, carilah dukungan."
+    }
+   ]
   }
  }
 }

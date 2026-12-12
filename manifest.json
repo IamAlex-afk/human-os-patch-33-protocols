@@ -1,7 +1,7 @@
 {
   "name": "Mind-OS: AI Dependency Self-Assessment",
   "short_name": "Mind-OS",
-  "description": "Free anonymous tests of AI dependency and fear of AI. 10 questions each, 12 languages, no signup, nothing is stored.",
+  "description": "Free anonymous tests of AI dependency and fear of AI. 10 questions each, 13 languages, no signup, nothing is stored.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/human-os-patch-33-protocols/",

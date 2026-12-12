@@ -529,6 +529,46 @@
      "text": "आप दिमाग़ी काम का बड़ा हिस्सा AI को सौंपते हैं। रोज़ एक काम पूरी तरह ख़ुद करें और AI के एक जवाब को किसी दूसरे स्रोत से जाँचें।"
     }
    ]
+  },
+  "id": {
+   "options": [
+    "Tidak pernah",
+    "Jarang",
+    "Kadang-kadang",
+    "Sering",
+    "Terus-menerus"
+   ],
+   "items": [
+    "Apakah kamu bertanya kepada AI alih-alih mencoba mengingat sesuatu sendiri?",
+    "Apakah kamu membiarkan AI menyimpan fakta, tanggal, atau nama yang sebenarnya bisa kamu ingat?",
+    "Apakah kamu cepat lupa hal yang baru diberitahukan AI karena tahu kamu bisa bertanya lagi?",
+    "Apakah kamu meminta AI memecahkan masalah sebelum mencobanya sendiri?",
+    "Apakah kamu menyerahkan seluruh tugas kepada AI alih-alih hanya bagian yang membuatmu buntu?",
+    "Apakah kamu memakai AI untuk mengambil keputusan yang sebenarnya bisa kamu ambil sendiri?",
+    "Apakah kamu cepat menyerah pada pertanyaan sulit karena AI bisa menjawabnya?",
+    "Apakah kamu menerima apa yang dikatakan AI tanpa memeriksanya?",
+    "Apakah kamu lebih memercayai jawaban AI daripada penalaranmu sendiri?",
+    "Apakah kamu meneruskan jawaban AI sebagai jawabanmu sendiri tanpa memahaminya?"
+   ],
+   "areas": {
+    "memory": "Ingatan",
+    "solving": "Memecahkan masalah sendiri",
+    "checking": "Memeriksa ucapan AI"
+   },
+   "levels": [
+    {
+     "name": "Sebagian besar kamu berpikir sendiri",
+     "text": "Kamu memakai AI sebagai pembantu dan tetap berpikir sendiri. Teruslah mencoba lebih dulu dan memeriksa jawaban AI."
+    },
+    {
+     "name": "AI mengambil sebagian proses berpikirmu",
+     "text": "Kamu menyerahkan cukup banyak proses berpikir kepada AI. Langkah kecil bisa membantu: coba dua menit sendiri dulu, lalu bandingkan dengan AI."
+    },
+    {
+     "name": "AI mengambil banyak proses berpikirmu",
+     "text": "Kamu menyerahkan banyak proses berpikir kepada AI. Coba satu tugas sehari sepenuhnya sendiri dan periksa satu jawaban AI dengan sumber lain."
+    }
+   ]
   }
  }
 }

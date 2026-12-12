@@ -542,6 +542,47 @@
      "text": "AI को लेकर आपकी चिंता ज़्यादा है। डराने वाली ख़बरें कम पढ़ना और सारांश की जगह मूल स्रोत पढ़ना मदद कर सकता है।"
     }
    ]
+  },
+  "id": {
+   "options": [
+    "Sangat tidak setuju",
+    "Tidak setuju",
+    "Netral",
+    "Setuju",
+    "Sangat setuju"
+   ],
+   "items": [
+    "Pikiran bahwa AI bisa menggantikan orang dalam pekerjaanku atau profesiku di masa depan membuatku khawatir.",
+    "Aku takut AI akan membuatku lebih sulit mendapatkan atau mempertahankan pekerjaan.",
+    "Aku khawatir AI bisa menghilangkan pekerjaan banyak orang.",
+    "Aku merasa cemas saat harus memahami alat AI yang baru.",
+    "Aku takut tertinggal karena AI berubah lebih cepat daripada yang bisa kuikuti.",
+    "Aku takut AI bisa mulai bertindak tanpa kendali manusia.",
+    "Aku khawatir orang tidak memahami bagaimana AI mengambil keputusan.",
+    "Aku khawatir AI berkembang lebih cepat daripada kemampuan manusia memutuskan cara membatasinya.",
+    "AI yang terlihat atau berbicara seperti manusia membuatku tidak nyaman.",
+    "Aku terganggu saat tidak bisa membedakan apakah aku sedang bicara dengan manusia atau dengan AI."
+   ],
+   "areas": {
+    "jobs": "Pekerjaan",
+    "learning": "Mengikuti perkembangan AI",
+    "control": "Kendali atas AI",
+    "humanlike": "AI yang mirip manusia"
+   },
+   "levels": [
+    {
+     "name": "Tenang terhadap AI",
+     "text": "Kamu memandang perkembangan AI dengan cukup tenang. Mengikuti berita dari sumber tepercaya sudah cukup."
+    },
+    {
+     "name": "Kekhawatiran yang terasa",
+     "text": "Sebagian kekhawatiran ini adalah reaksi wajar terhadap perubahan yang cepat. Hal yang konkret membantu: cari tahu bagaimana AI benar-benar dipakai di bidangmu dan coba sendiri satu alat AI."
+    },
+    {
+     "name": "Kekhawatiran yang kuat",
+     "text": "Kekhawatiranmu tentang AI cukup kuat. Membatasi berita yang menakutkan dan membaca sumber asli alih-alih cerita ulang bisa membantu."
+    }
+   ]
   }
  }
 }

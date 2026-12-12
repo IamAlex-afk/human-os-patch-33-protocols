@@ -529,6 +529,46 @@
      "text": "आपकी आदतें फ़ायदे को ख़त्म कर सकती हैं। एक हफ़्ता लिखें कि किन कामों को AI ने सच में तेज़ किया, और बाक़ी बिना AI के करें।"
     }
    ]
+  },
+  "id": {
+   "options": [
+    "Tidak pernah",
+    "Jarang",
+    "Kadang-kadang",
+    "Sering",
+    "Terus-menerus"
+   ],
+   "items": [
+    "Apakah kamu menghabiskan lebih banyak waktu untuk merumuskan ulang permintaan ke AI daripada waktu yang dibutuhkan tugas itu sendiri?",
+    "Apakah kamu meminta AI mengerjakan tugas kecil yang sebenarnya lebih cepat kamu kerjakan sendiri?",
+    "Apakah kamu melantur ke obrolan dengan AI yang tidak ada hubungannya dengan tugas yang sedang kamu kerjakan?",
+    "Apakah kamu harus mengulang atau memperbaiki pekerjaan karena jawaban AI ternyata salah?",
+    "Apakah kamu mengandalkan AI untuk keputusan yang rumit tanpa memeriksa apakah AI mampu menanganinya?",
+    "Apakah kamu menunda memulai tugas sampai AI memberimu rencana?",
+    "Apakah kamu kehilangan fokus saat berpindah antara pekerjaanmu dan chat dengan AI?",
+    "Apakah kamu merasa AI membuatmu lebih cepat tanpa memeriksa apakah memang begitu?",
+    "Apakah kamu mengakhiri hari dengan lebih sedikit tugas selesai daripada rencana, padahal banyak memakai AI?",
+    "Apakah kamu sulit menyebutkan apa yang benar-benar dihemat AI untukmu minggu ini?"
+   ],
+   "areas": {
+    "time": "Waktu dengan AI",
+    "flow": "Alur kerja",
+    "benefit": "Manfaat yang tidak jelas"
+   },
+   "levels": [
+    {
+     "name": "AI kebanyakan membantu pekerjaanmu",
+     "text": "Kebiasaanmu memberi ruang bagi manfaat yang bisa diberikan AI. Terus pilih tugas yang memang terbantu olehnya."
+    },
+    {
+     "name": "AI membantu, tetapi juga menyita waktu",
+     "text": "Sebagian kebiasaan menghabiskan waktu yang dihemat AI. Langkah kecil bisa membantu: sebelum mengerjakan tugas, putuskan apakah tugas itu benar-benar butuh AI."
+    },
+    {
+     "name": "AI bisa lebih banyak menyita daripada memberi",
+     "text": "Kebiasaanmu bisa menghapus keuntungannya. Coba selama seminggu catat tugas mana yang benar-benar dipercepat AI, dan kerjakan sisanya tanpa AI."
+    }
+   ]
   }
  }
 }

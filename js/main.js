@@ -16,7 +16,8 @@
     pt: { flag: '🇵🇹', name: 'Português', code: 'PT' },
     ko: { flag: '🇰🇷', name: '한국어',     code: 'KO' },
     it: { flag: '🇮🇹', name: 'Italiano',  code: 'IT' },
-    hi: { flag: '🇮🇳', name: 'हिन्दी',     code: 'HI' }
+    hi: { flag: '🇮🇳', name: 'हिन्दी',     code: 'HI' },
+    id: { flag: '🇮🇩', name: 'Bahasa Indonesia', code: 'ID' }
   };
 
   const LANG_SUGGEST = {
@@ -31,7 +32,8 @@
     pt: { text: 'Parece que o seu navegador está em português.', link: 'Ver em português', close: 'Fechar' },
     ko: { text: '브라우저 언어가 한국어로 설정된 것 같습니다.', link: '한국어로 보기', close: '닫기' },
     it: { text: 'Sembra che il tuo browser sia impostato in italiano.', link: 'Vedi in italiano', close: 'Chiudi' },
-    hi: { text: 'लगता है आपका ब्राउज़र हिंदी में सेट है।', link: 'हिंदी में देखें', close: 'बंद करें' }
+    hi: { text: 'लगता है आपका ब्राउज़र हिंदी में सेट है।', link: 'हिंदी में देखें', close: 'बंद करें' },
+    id: { text: 'Sepertinya browsermu memakai bahasa Indonesia.', link: 'Lihat dalam bahasa Indonesia', close: 'Tutup' }
   };
 
   function initLangSuggestBanner() {

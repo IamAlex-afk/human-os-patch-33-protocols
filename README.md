@@ -2,7 +2,7 @@
 
 **Free, anonymous self-check tests about how you use AI — scored in your browser, no signup, no data collection.**
 
-Mind-OS has five short client-side tests of 10 questions each, in 12 languages, plus the 33 Protocols. The questions, answer options and scoring are open under CC BY 4.0 in [scales/](scales/).
+Mind-OS has five short client-side tests of 10 questions each, in 13 languages, plus the 33 Protocols. The questions, answer options and scoring are open under CC BY 4.0 in [scales/](scales/).
 
 It's built around **the 33 Protocols** — a philosophical cognitive tool and systems-engineering framework, co-authored through a Human-in-the-Loop (HITL) process, that treats human cognition as an operating system that can be debugged, patched, and upgraded for the AI era.
 

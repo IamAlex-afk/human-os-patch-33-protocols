@@ -79,7 +79,7 @@
   var STEP_WORDS = {
     en: ['Back', 'Next'], ru: ['Назад', 'Далее'], es: ['Atrás', 'Siguiente'], de: ['Zurück', 'Weiter'],
     fr: ['Retour', 'Suivant'], ja: ['戻る', '次へ'], vi: ['Quay lại', 'Tiếp'], th: ['ย้อนกลับ', 'ถัดไป'],
-    pt: ['Voltar', 'Próxima'], ko: ['이전', '다음'], it: ['Indietro', 'Avanti'], hi: ['पीछे', 'आगे']
+    pt: ['Voltar', 'Próxima'], ko: ['이전', '다음'], it: ['Indietro', 'Avanti'], hi: ['पीछे', 'आगे'], id: ['Kembali', 'Berikutnya']
   };
   var words = STEP_WORDS[(document.documentElement.lang || 'en').slice(0, 2)] || STEP_WORDS.en;
   var qs = Array.prototype.slice.call(form.querySelectorAll('fieldset.scale-q'));

@@ -11,7 +11,7 @@ First published: 2025
 
 /* TECHNOLOGY */
 HTML5, CSS3, Vanilla JavaScript, PWA
-Languages: English, Russian, Spanish, German, French, Japanese, Vietnamese, Thai, Portuguese, Korean, Italian, Hindi
+Languages: English, Russian, Spanish, German, French, Japanese, Vietnamese, Thai, Portuguese, Korean, Italian, Hindi, Indonesian
 
 /* SCIENCE */
 Mind-OS Open Scales (CC BY 4.0): https://iamalex-afk.github.io/human-os-patch-33-protocols/scales/
