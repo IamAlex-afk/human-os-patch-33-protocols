@@ -73,6 +73,68 @@
 
   form.addEventListener('change', function () { missing.hidden = true; });
 
+  // One statement per screen with a progress bar (2026-12-12). Built over the same form, so without JS
+  // the page stays the full list and scoring is untouched. A tap/click on an answer moves on by itself;
+  // keyboard users move with the Next button, so arrow keys inside a group never skip a statement.
+  var STEP_WORDS = {
+    en: ['Back', 'Next'], ru: ['Назад', 'Далее'], es: ['Atrás', 'Siguiente'], de: ['Zurück', 'Weiter'],
+    fr: ['Retour', 'Suivant'], ja: ['戻る', '次へ'], vi: ['Quay lại', 'Tiếp'], th: ['ย้อนกลับ', 'ถัดไป'],
+    pt: ['Voltar', 'Próxima'], ko: ['이전', '다음'], it: ['Indietro', 'Avanti'], hi: ['पीछे', 'आगे']
+  };
+  var words = STEP_WORDS[(document.documentElement.lang || 'en').slice(0, 2)] || STEP_WORDS.en;
+  var qs = Array.prototype.slice.call(form.querySelectorAll('fieldset.scale-q'));
+  var submitBtn = form.querySelector('.scale-submit');
+  if (qs.length === n && submitBtn && !window.matchMedia('print').matches) {
+    form.classList.add('scale-stepper');
+    var bar = document.createElement('div');
+    bar.className = 'scale-progress';
+    bar.innerHTML = '<div class="scale-progress-track" aria-hidden="true"><div class="scale-progress-fill"></div></div>' +
+      '<span class="scale-progress-text" aria-live="polite"></span>';
+    form.insertBefore(bar, qs[0]);
+    var nav = document.createElement('div');
+    nav.className = 'scale-step-nav';
+    nav.innerHTML = '<button type="button" class="scale-back">← ' + words[0] + '</button>' +
+      '<button type="button" class="scale-next">' + words[1] + ' →</button>';
+    form.insertBefore(nav, missing);
+    var backBtn = nav.querySelector('.scale-back'), nextBtn = nav.querySelector('.scale-next');
+    var fill = bar.querySelector('.scale-progress-fill'), ptext = bar.querySelector('.scale-progress-text');
+    var cur = 0, pointer = false, timer = null;
+    var answered = function (i) { return !!qs[i].querySelector('input:checked'); };
+    var show = function (i, focus) {
+      cur = i;
+      qs.forEach(function (q, k) { q.hidden = k !== i; });
+      ptext.textContent = (i + 1) + ' / ' + n;
+      fill.style.width = ((i + (answered(i) ? 1 : 0)) / n * 100) + '%';
+      backBtn.disabled = i === 0;
+      var last = i === n - 1;
+      nextBtn.hidden = last;
+      nextBtn.disabled = !answered(i);
+      submitBtn.hidden = !last;
+      var top = bar.getBoundingClientRect().top;
+      if (top < 0 || top > window.innerHeight * 0.5) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (focus) qs[i].querySelector('legend').focus({ preventScroll: true });
+    };
+    qs.forEach(function (q) { q.querySelector('legend').setAttribute('tabindex', '-1'); });
+    form.addEventListener('pointerdown', function () { pointer = true; });
+    form.addEventListener('keydown', function () { pointer = false; });
+    form.addEventListener('change', function (e) {
+      var i = qs.indexOf(e.target.closest('fieldset.scale-q'));
+      if (i !== cur) return;
+      nextBtn.disabled = false;
+      fill.style.width = ((i + 1) / n * 100) + '%';
+      clearTimeout(timer);
+      if (pointer && i < n - 1) timer = setTimeout(function () { show(i + 1, true); }, 280);
+      else if (pointer) submitBtn.focus({ preventScroll: true });
+    });
+    nextBtn.addEventListener('click', function () { if (answered(cur) && cur < n - 1) show(cur + 1, true); });
+    backBtn.addEventListener('click', function () { clearTimeout(timer); if (cur > 0) show(cur - 1, true); });
+    // The submit handler above jumps to the first unanswered statement; in stepper mode show that one.
+    form.addEventListener('submit', function () {
+      for (var k = 0; k < n; k++) if (!answered(k)) { show(k, true); return; }
+    }, true);
+    show(0, false);
+  }
+
   // Opt-in saving for a later comparison; storage may be unavailable (private mode), then the buttons just say nothing.
   var KEY = 'mindos-results-' + form.dataset.test;
   var box = document.getElementById('scaleSaveBox');
