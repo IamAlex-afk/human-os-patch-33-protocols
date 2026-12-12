@@ -1617,3 +1617,67 @@ a.chooser-card:hover, a.chooser-card:focus-visible { border-color: var(--accent)
 .scale-step-nav button:focus-visible, .scale-stepper .scale-q legend:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .scale-stepper .scale-submit[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .scale-progress-fill { transition: none; } .scale-stepper .scale-q:not([hidden]) { animation: none; } }
+
+/* Home: "What this assessment measures" folded under the test (tools/home_order.py) */
+details.info-more { border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); padding: 0.25rem 1.25rem; margin: 0 0 1.5rem; }
+details.info-more > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 48px; }
+details.info-more > summary::-webkit-details-marker { display: none; }
+details.info-more > summary h2 { margin: 0; font-size: 1.1rem; }
+details.info-more > summary::after { content: '+'; font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+details.info-more[open] > summary::after { content: '−'; }
+details.info-more > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 0.5rem; }
+details.info-more[open] { padding-bottom: 1rem; }
+
+/* Header "Choose a test" menu (tools/site_menu.py). The list hangs from .site-nav, so the
+   scrolling .site-links row never clips it. */
+.site-nav { position: relative; }
+.site-menu { position: static; }
+.site-menu > summary { list-style: none; cursor: pointer; white-space: nowrap; padding: 0.4rem 0.85rem; border-radius: 2rem;
+  border: 1px solid var(--accent); color: var(--text); font-weight: 600; font-size: 0.9rem; min-height: 2.5rem; display: inline-flex; align-items: center; gap: 0.35rem; }
+.site-menu > summary::-webkit-details-marker { display: none; }
+.site-menu > summary::after { content: '▾'; color: var(--accent); }
+.site-menu[open] > summary { background: var(--accent-soft); }
+.site-menu > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.site-menu-list { position: absolute; left: 0; right: 0; top: calc(100% + 0.25rem); z-index: 50; margin: 0; padding: 0.5rem; list-style: none;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.25rem; max-width: 52rem; }
+.site-menu-list a { display: flex; align-items: center; min-height: 44px; padding: 0.5rem 0.75rem; border-radius: 0.6rem; color: var(--text); text-decoration: none; }
+.site-menu-list a:hover, .site-menu-list a:focus-visible { background: var(--accent-soft); outline: none; }
+.site-menu-list a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+@media print { .site-menu { display: none; } }
+.menu-phone-only { display: none; }
+@media (max-width: 600px) {
+  /* phone: FAQ / Protocols move into the menu so the header stays one row */
+  .site-links > a.site-link:not(.site-link-cta) { display: none; }
+  .menu-phone-only { display: list-item; }
+  .site-menu > summary { min-height: 2.75rem; font-size: 0.9rem; }
+}
+
+/* Language suggestion: a slim one-line strip; close button is a full 44 px target (WCAG 2.5.8) */
+.lang-suggest-banner { flex-wrap: nowrap; justify-content: flex-start; gap: 0.6rem; padding: 0.3rem 0.3rem 0.3rem 0.9rem; margin-bottom: 1rem; font-size: 0.85rem; border-radius: 0.6rem; }
+.lang-suggest-banner > span:first-child, #langSuggestText { flex: 1 1 auto; min-width: 0; }
+.lang-suggest-close { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 0.5rem; }
+.lang-suggest-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (max-width: 600px) { #langSuggestText { display: none; } .lang-suggest-link { flex: 1; } }
+.lang-suggest-link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Home: "Your saved results" (tools/profile_pages.py + js/profile.js), hidden until something is saved */
+.my-results { border: 1px solid var(--accent); border-radius: 1rem; background: var(--surface); padding: 1.25rem; margin: 0 0 1.5rem; }
+.my-results[hidden] { display: none; }
+.my-results h2 { margin: 0 0 0.35rem; font-size: 1.2rem; }
+.myres-intro { margin: 0 0 0.9rem; color: var(--text-dim); font-size: 0.9rem; }
+.myres-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.myres-row { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 0.75rem; align-items: center; }
+.myres-name { color: var(--text); font-weight: 600; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center; }
+.myres-name:hover, .myres-name:focus-visible { color: var(--accent); }
+.myres-val { color: var(--text-dim); font-size: 0.88rem; font-variant-numeric: tabular-nums; text-align: right; }
+.myres-row.has-result .myres-val { color: var(--accent); font-weight: 700; }
+.myres-bar { grid-column: 1 / -1; height: 8px; border-radius: 999px; background: var(--border); overflow: hidden; }
+.myres-bar span { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 999px; }
+.myres-diff { grid-column: 1 / -1; font-size: 0.82rem; color: var(--text-dim); }
+.myres-diff:empty { display: none; }
+.myres-actions { margin: 1rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+.myres-forget { min-height: 44px; padding: 0.5rem 1rem; border-radius: 0.75rem; border: 1px solid var(--border); background: transparent; color: var(--text-dim); font: inherit; cursor: pointer; }
+.myres-forget:hover, .myres-forget:focus-visible { color: var(--text); border-color: var(--text-dim); }
+.myres-msg { color: var(--accent); font-size: 0.9rem; }
+footer nav.lang-links a { color: var(--accent); }

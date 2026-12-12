@@ -45,9 +45,11 @@
     document.getElementById('langSuggestText').textContent = msg.text;
     const link = document.getElementById('langSuggestLink');
     link.textContent = msg.link;
-    link.href = window.SITE_LANG
+    // Same page in the other language (every page exists in all 12), not that language's home page.
+    const file = (location.pathname.split('/').pop() || '').replace(/^index\.html$/, '');
+    link.href = (window.SITE_LANG
       ? (browserLang === 'en' ? '../' : '../' + browserLang + '/')
-      : (browserLang === 'en' ? './' : browserLang + '/');
+      : (browserLang === 'en' ? './' : browserLang + '/')) + file;
 
     const closeBtn = document.getElementById('langSuggestClose');
     closeBtn.setAttribute('aria-label', msg.close);
@@ -516,5 +518,15 @@
       const li = document.getElementById('pwaInstallLi');
       if (li) li.style.display = 'none';
     });
+  });
+})();
+
+// Header "Choose a test" menu: close it on Escape or a click outside (it is a native <details>).
+(function () {
+  var menu = document.querySelector('.site-menu');
+  if (!menu) return;
+  document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
   });
 })();
