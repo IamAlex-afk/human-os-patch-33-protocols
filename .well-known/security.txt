@@ -1,5 +1,5 @@
-Contact: https://github.com/IamAlex-afk/human-os-patch-33-protocols/issues
+Contact: https://github.com/IamAlex-afk/human-os-patch-33-protocols/security/advisories/new
 Preferred-Languages: en, ru
-Scope: https://iamalex-afk.github.io/human-os-patch-33-protocols/
-Policy: This site collects zero user data. All processing is browser-local.
-Expires: 2027-01-01T00:00:00.000Z
+Canonical: https://iamalex-afk.github.io/human-os-patch-33-protocols/.well-known/security.txt
+Policy: https://github.com/IamAlex-afk/human-os-patch-33-protocols/blob/main/SECURITY.md
+Expires: 2027-12-01T00:00:00.000Z
