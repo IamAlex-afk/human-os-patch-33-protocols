@@ -27,31 +27,25 @@ jobs:
           path: '.'
       - id: deployment
         uses: actions/deploy-pages@v4
-      - name: Notify IndexNow (Bing/Yandex/Seznam/Naver) of all 12 language pages
+      - name: Notify IndexNow (Bing, Yandex, Seznam, Naver) of the changed pages in the sitemap
         run: |
-          CHANGED=$(git diff --name-only HEAD~1 HEAD -- index.html 'ru/index.html' 'es/index.html' 'de/index.html' 'fr/index.html' 'ja/index.html' 'vi/index.html' 'th/index.html' 'pt/index.html' 'ko/index.html' 'it/index.html' 'hi/index.html' sitemap.xml || true)
-          if [ -z "$CHANGED" ]; then
-            echo "No relevant page changes, skipping IndexNow ping."
-            exit 0
-          fi
-          curl -s -X POST "https://api.indexnow.org/IndexNow" \
-            -H "Content-Type: application/json; charset=utf-8" \
-            -d '{
-              "host": "iamalex-afk.github.io",
-              "key": "db1ef934887c65b2df9a80e30ed263aa",
-              "keyLocation": "https://iamalex-afk.github.io/human-os-patch-33-protocols/db1ef934887c65b2df9a80e30ed263aa.txt",
-              "urlList": [
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/ru/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/es/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/de/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/fr/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/ja/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/vi/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/th/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/pt/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/ko/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/it/",
-                "https://iamalex-afk.github.io/human-os-patch-33-protocols/hi/"
-              ]
-            }'
+          python3 - <<'PY'
+          import json, subprocess, urllib.request
+          base = 'https://iamalex-afk.github.io/human-os-patch-33-protocols/'
+          key = 'db1ef934887c65b2df9a80e30ed263aa'
+          changed = subprocess.run(['git', 'diff', '--name-only', 'HEAD~1', 'HEAD', '--', '*.html'],
+                                   capture_output=True, text=True, check=True).stdout.split()
+          listed = set(open('sitemap.txt', encoding='utf-8').read().split())
+          urls = [base + (f[:-len('index.html')] if f.split('/')[-1] == 'index.html' else f) for f in changed]
+          urls = sorted(set(urls) & listed)
+          if not urls:
+              print('No changed pages from the sitemap.')
+              raise SystemExit
+          body = {'host': 'iamalex-afk.github.io', 'key': key, 'keyLocation': f'{base}{key}.txt', 'urlList': urls}
+          req = urllib.request.Request('https://api.indexnow.org/IndexNow', json.dumps(body).encode(),
+                                       {'Content-Type': 'application/json; charset=utf-8'})
+          try:
+              print(len(urls), 'URLs sent, HTTP', urllib.request.urlopen(req, timeout=30).status)
+          except OSError as e:
+              print('::warning::IndexNow not accepted:', e)
+          PY

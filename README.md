@@ -66,6 +66,12 @@ Reorganize legacy beliefs, execute a hard reset for burnout, and install new cog
 
 ---
 
+## 🤝 Help and contributing
+
+Translation fixes, corrections and bug reports are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Questions: [SUPPORT.md](SUPPORT.md). What changed: [CHANGELOG.md](CHANGELOG.md). Please never post your answers or scores.
+
+---
+
 ## ⚠️ Protocol 0 (Disclaimer)
 
 **Mind-OS** and the **33 Protocols** are philosophical cognitive tools and independent research artifacts. They are not a substitute for professional medical or psychological diagnosis, advice, or treatment. This is a theoretical framework for cognitive refactoring and human-AI alignment exploration. Use at your own risk.
